@@ -1,5 +1,7 @@
 # My Little Pony® Templates
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/mlp-templates)
+
 ```
                             _(\_/)      -------------
                           ,((((^`\     < Fuck React! >
